@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة المعرفة - تعلم بلا حدود</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="background-animation">
+        <div class="floating-shape shape-1"></div>
+        <div class="floating-shape shape-2"></div>
+        <div class="floating-shape shape-3"></div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">منصة المعرفة</div>
+            <ul class="nav-links">
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#courses">الدورات</a></li>
+                <li><a href="#features">المميزات</a></li>
+                <li><a href="#contact">تواصل معنا</a></li>
+            </ul>
+            <div class="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>ابدأ رحلتك <span class="highlight">التعليمية</span> معنا</h1>
+                <p>اكتشف آلاف الدورات التعليمية في مختلف المجالات وتعلم من أفضل المدربين حول العالم</p>
+                <div class="cta-buttons">
+                    <a href="#courses" class="btn btn-primary">استكشف الدورات</a>
+                    <a href="#contact" class="btn btn-secondary">تواصل معنا</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <svg width="100%" height="auto" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="250" cy="250" r="200" fill="url(#grad1)" opacity="0.2"/>
+                    <rect x="150" y="150" width="200" height="250" rx="20" fill="white" stroke="#FF6B35" stroke-width="3"/>
+                    <rect x="170" y="190" width="160" height="8" rx="4" fill="#FFE5DD"/>
+                    <rect x="170" y="220" width="120" height="8" rx="4" fill="#FFE5DD"/>
+                    <rect x="170" y="250" width="140" height="8" rx="4" fill="#FFE5DD"/>
+                    <circle cx="250" cy="320" r="40" fill="url(#grad2)"/>
+                    <path d="M235 320 L245 330 L265 310" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                    <defs>
+                        <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#FF6B35;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#F7931E;stop-opacity:1" />
+                        </linearGradient>
+                        <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#FF6B35;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#F7931E;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="stats-container">
+            <div class="stat-item">
+                <span class="stat-number" data-target="50000">0</span>
+                <span class="stat-label">طالب</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="500">0</span>
+                <span class="stat-label">دورة تعليمية</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="150">0</span>
+                <span class="stat-label">مدرب محترف</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="98">0</span>
+                <span class="stat-label">% رضا العملاء</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section class="courses" id="courses">
+        <div class="section-header">
+            <h2>الدورات الأكثر شعبية</h2>
+            <p>اختر من بين مجموعة واسعة من الدورات المصممة لتطوير مهاراتك</p>
+        </div>
+        <div class="courses-grid">
+            <div class="course-card">
+                <div class="course-image">💻</div>
+                <div class="course-content">
+                    <span class="course-category">برمجة</span>
+                    <h3 class="course-title">تطوير تطبيقات الويب الحديثة</h3>
+                    <p>تعلم HTML, CSS, JavaScript وأحدث التقنيات لبناء تطبيقات ويب تفاعلية واحترافية</p>
+                    <div class="course-meta">
+                        <span>⏱️ 40 ساعة</span>
+                        <span>⭐ 4.8</span>
+                    </div>
+                </div>
+            </div>
+            <div class="course-card">
+                <div class="course-image" style="background: linear-gradient(135deg, #667EEA 0%, #764BA2 100%);">🎨</div>
+                <div class="course-content">
+                    <span class="course-category">تصميم</span>
+                    <h3 class="course-title">أساسيات التصميم الجرافيكي</h3>
+                    <p>اكتشف عالم التصميم وتعلم استخدام أدوات Adobe وإنشاء تصاميم إبداعية مذهلة</p>
+                    <div class="course-meta">
+                        <span>⏱️ 35 ساعة</span>
+                        <span>⭐ 4.9</span>
+                    </div>
+                </div>
+            </div>
+            <div class="course-card">
+                <div class="course-image" style="background: linear-gradient(135deg, #FA709A 0%, #FEE140 100%);">📊</div>
+                <div class="course-content">
+                    <span class="course-category">تسويق</span>
+                    <h3 class="course-title">التسويق الرقمي المتقدم</h3>
+                    <p>استراتيجيات التسويق عبر الإنترنت، SEO، والإعلانات الممولة لتنمية أعمالك</p>
+                    <div class="course-meta">
+                        <span>⏱️ 30 ساعة</span>
+                        <span>⭐ 4.7</span>
+                    </div>
+                </div>
+            </div>
+            <div class="course-card">
+                <div class="course-image" style="background: linear-gradient(135deg, #48C6EF 0%, #6F86D6 100%);">🤖</div>
+                <div class="course-content">
+                    <span class="course-category">ذكاء اصطناعي</span>
+                    <h3 class="course-title">مقدمة في الذكاء الاصطناعي</h3>
+                    <p>تعرف على أساسيات الذكاء الاصطناعي وتعلم الآلة وتطبيقاتها العملية</p>
+                    <div class="course-meta">
+                        <span>⏱️ 45 ساعة</span>
+                        <span>⭐ 5.0</span>
+                    </div>
+                </div>
+            </div>
+            <div class="course-card">
+                <div class="course-image" style="background: linear-gradient(135deg, #FD6585 0%, #FFC857 100%);">📱</div>
+                <div class="course-content">
+                    <span class="course-category">تطبيقات</span>
+                    <h3 class="course-title">تطوير تطبيقات الموبايل</h3>
+                    <p>ابنِ تطبيقات iOS و Android باستخدام React Native و Flutter</p>
+                    <div class="course-meta">
+                        <span>⏱️ 50 ساعة</span>
+                        <span>⭐ 4.8</span>
+                    </div>
+                </div>
+            </div>
+            <div class="course-card">
+                <div class="course-image" style="background: linear-gradient(135deg, #A8E063 0%, #56AB2F 100%);">💼</div>
+                <div class="course-content">
+                    <span class="course-category">إدارة</span>
+                    <h3 class="course-title">مهارات القيادة وإدارة المشاريع</h3>
+                    <p>طور مهاراتك القيادية وتعلم إدارة الفرق والمشاريع بفعالية</p>
+                    <div class="course-meta">
+                        <span>⏱️ 25 ساعة</span>
+                        <span>⭐ 4.6</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="features-container">
+            <div class="section-header">
+                <h2>لماذا تختارنا؟</h2>
+                <p>نقدم لك تجربة تعليمية متميزة ومتكاملة</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🎓</div>
+                    <h3 class="feature-title">محتوى عالي الجودة</h3>
+                    <p class="feature-desc">دورات تعليمية مصممة بعناية من قبل خبراء في مجالاتهم لضمان أفضل تجربة تعلم</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3 class="feature-title">تعلم بالسرعة التي تناسبك</h3>
+                    <p class="feature-desc">ادرس في أي وقت ومن أي مكان بالوتيرة التي تناسب جدولك الشخصي</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🏆</div>
+                    <h3 class="feature-title">شهادات معتمدة</h3>
+                    <p class="feature-desc">احصل على شهادات معترف بها عالمياً عند إكمال الدورات بنجاح</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">👥</div>
+                    <h3 class="feature-title">مجتمع تفاعلي</h3>
+                    <p class="feature-desc">انضم لمجتمع من المتعلمين والخبراء وشارك معرفتك وخبراتك</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💡</div>
+                    <h3 class="feature-title">مشاريع عملية</h3>
+                    <p class="feature-desc">طبق ما تعلمته من خلال مشاريع حقيقية تثري سيرتك الذاتية</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📞</div>
+                    <h3 class="feature-title">دعم متواصل</h3>
+                    <p class="feature-desc">فريق دعم متاح على مدار الساعة للإجابة على استفساراتك ومساعدتك</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter" id="contact">
+        <div class="newsletter-content">
+            <h2>اشترك في نشرتنا البريدية</h2>
+            <p>احصل على آخر التحديثات والعروض الحصرية مباشرة في بريدك الإلكتروني</p>
+            <form class="newsletter-form" onsubmit="handleSubmit(event)">
+                <input type="email" class="newsletter-input" placeholder="أدخل بريدك الإلكتروني" required>
+                <button type="submit" class="newsletter-btn">اشترك الآن</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>منصة المعرفة</h3>
+                <p>نوفر أفضل الدورات التعليمية لمساعدتك على تحقيق أهدافك المهنية والشخصية</p>
+                <div class="social-links">
+                    <a href="#">📘</a>
+                    <a href="#">🐦</a>
+                    <a href="#">📷</a>
+                    <a href="#">💼</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>روابط سريعة</h3>
+                <ul>
+                    <li><a href="#">عن المنصة</a></li>
+                    <li><a href="#">الدورات</a></li>
+                    <li><a href="#">المدونة</a></li>
+                    <li><a href="#">الأسئلة الشائعة</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>الدعم</h3>
+                <ul>
+                    <li><a href="#">مركز المساعدة</a></li>
+                    <li><a href="#">اتصل بنا</a></li>
+                    <li><a href="#">سياسة الخصوصية</a></li>
+                    <li><a href="#">شروط الاستخدام</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>تواصل معنا</h3>
+                <ul>
+                    <li>📧 info@learning.com</li>
+                    <li>📱 +20 123 456 7890</li>
+                    <li>📍 القاهرة، مصر</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 منصة المعرفة. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" onclick="scrollToTop()">↑</button>
+
+    <script src="index.js"></script>
+</body>
+</html>
